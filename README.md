@@ -1,5 +1,5 @@
 # Antibody Developability Prediction on GDPa1
-[https://www.kaggle.com/code/a6du101/antibody-developability-model](Link to Kaggle Notebook)
+[Link to Kaggle Original Notebook](https://www.kaggle.com/code/a6du101/antibody-developability-model)
 Sequence-based prediction of five antibody developability assays from paired heavy/light chains, on Ginkgo Datapoints' public **GDPa1** benchmark (~240 therapeutic IgGs): self-association (AC-SINS), polyreactivity (PR_CHO), hydrophobicity (HIC), thermostability (Tm2) and expression titer.
 
 ## Why I built this
